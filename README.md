@@ -1,16 +1,32 @@
-# bmi_calculator
+🩺 BMI Calculator App
 
-A new Flutter project.
+A simple and beautiful BMI (Body Mass Index) Calculator App built with Flutter.
+This app helps users calculate their Body Mass Index based on height and weight and provides an instant result with health category feedback (Underweight, Normal, Overweight, or Obese).
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+Enter height and weight easily
 
-A few resources to get you started if this is your first Flutter project:
+Calculate BMI instantly
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Display BMI value with color-coded health status
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Responsive UI for all screen sizes
+
+Clean and modern Flutter design
+
+🧮 BMI Formula
+BMI=(height (m))2weight (kg)​
+
+🛠️ Technologies Used
+
+Flutter
+
+Dart
+
+Material Design
+
+💡 About
+
+This project was created to practice Flutter UI and state management, while learning about real-world health app design and user input validation.
+	​
